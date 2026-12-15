@@ -20,6 +20,9 @@ Open http://localhost:8000 in a browser.
 
 - `index.html` — page content, responsive CSS, original portrait, SVG illustrations and lightweight JavaScript.
 - Interactive Boolean logic lab with two binary inputs and XOR, AND, OR and NAND modes.
+- Filterable project gallery with categorized technology stacks and expandable project notes.
+- Lightweight scroll progress, entry transitions, interactive signal feedback and pointer-aware project artwork; reduced-motion preferences are respected.
+- Contact form includes a message counter, visible delivery feedback and an optional copy-email action.
 - Theme selection respects the device preference and can be changed manually.
 - The contact form uses Formspree; direct email is available as a fallback.
 
