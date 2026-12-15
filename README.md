@@ -19,6 +19,7 @@ Open http://localhost:8000 in a browser.
 ## Structure
 
 - `index.html` — page content, responsive CSS, original portrait, SVG illustrations and lightweight JavaScript.
+- Interactive Boolean logic lab with two binary inputs and XOR, AND, OR and NAND modes.
 - Theme selection respects the device preference and can be changed manually.
 - The contact form uses Formspree; direct email is available as a fallback.
 
