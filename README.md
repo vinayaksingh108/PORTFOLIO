@@ -19,9 +19,9 @@ Open http://localhost:8000 in a browser.
 ## Structure
 
 - `index.html` — page content, responsive CSS, original portrait, SVG illustrations and lightweight JavaScript.
-- Animated technology waterfall with twelve languages, frameworks and tools, a sunrise scene, and a pause/resume control.
+- ORBIT: interactive technology map with eight selectable nodes, animated orbital tracers, and a local command console for navigating projects and skills.
 - Filterable project gallery with categorized technology stacks and expandable project notes.
-- Lightweight scroll progress, entry transitions, pausable technology waterfall and pointer-aware project artwork; reduced-motion preferences are respected.
+- Lightweight scroll progress, entry transitions, orbital motion and pointer-aware project artwork; reduced-motion preferences are respected.
 - Contact form includes a message counter, visible delivery feedback and an optional copy-email action.
 - Theme selection respects the device preference and can be changed manually.
 - The contact form uses Formspree; direct email is available as a fallback.
