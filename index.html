@@ -298,6 +298,47 @@ footer{border-top:1px solid var(--line);padding-block:25px}
 @media(prefers-reduced-motion:reduce){.orbital-station .orbital-satellite{animation:none!important}.orbit-node:hover,.orbit-node[aria-pressed="true"]{transform:translate(-50%,-50%)}}
 @media print{.orbital-station{display:none!important}}
 
+
+/* Open source — a contribution archive in the portfolio's own editorial style. */
+#open-source{--pr-merged:#6946a0;--pr-open:#256348;--pr-closed:#a63b40}
+:root[data-theme="dark"] #open-source{--pr-merged:#d4b8ff;--pr-open:#a9e2b8;--pr-closed:#ffadb2}
+.oss-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;margin-bottom:22px}
+.oss-filters{display:flex;flex-wrap:wrap;gap:7px}
+.oss-filter{display:flex;align-items:center;gap:7px;min-height:42px;border:1px solid var(--line);border-radius:5px;background:var(--card);color:var(--muted);padding:8px 12px;font:600 12px/1.3 var(--sans);transition:border-color .18s,background .18s}
+.oss-filter strong{font:600 16px/1 var(--mono);color:var(--ink)}
+.oss-filter[data-pr-filter="merged"] strong{color:var(--pr-merged)}
+.oss-filter[data-pr-filter="open"] strong{color:var(--pr-open)}
+.oss-filter[data-pr-filter="closed"] strong{color:var(--pr-closed)}
+.oss-filter[aria-pressed="true"]{border-color:var(--ink);background:var(--soft);color:var(--ink)}
+.oss-filter:not(:disabled):hover{border-color:var(--accent)}
+.oss-filter:disabled{cursor:default}
+.oss-github{font-size:13px;flex-shrink:0}
+.oss-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.oss-card{--pr-state:var(--pr-open);min-width:0;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 2px 0 var(--line);transition:border-color .2s,box-shadow .2s,transform .2s}
+.oss-card[data-pr-status="merged"]{--pr-state:var(--pr-merged)}
+.oss-card[data-pr-status="closed"]{--pr-state:var(--pr-closed)}
+.oss-card:hover,.oss-card:focus-within{border-color:var(--pr-state);box-shadow:0 7px 22px color-mix(in srgb,var(--ink) 8%,transparent);transform:translateY(-3px)}
+.oss-card-link,.oss-card-link:hover{display:flex;flex-direction:column;min-height:222px;height:100%;padding:17px;color:var(--ink);border-radius:8px}
+.oss-card-top{display:flex;align-items:center;gap:9px;min-width:0;flex-wrap:wrap}
+.oss-avatar{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--muted);font:600 13px var(--mono)}
+.oss-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:var(--card)}
+.oss-org{display:grid;flex:1 1 52px;min-width:0;line-height:1.25;gap:4px}
+.oss-org strong{font-size:12px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.oss-org>span{color:var(--muted);font:11px var(--mono)}
+.oss-badge{flex:none;padding:5px 7px;border:1px solid color-mix(in srgb,var(--pr-state) 40%,var(--line));border-radius:4px;background:color-mix(in srgb,var(--pr-state) 10%,var(--card));color:var(--pr-state);font:600 10px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.025em}
+.oss-card h3{margin:19px 0 10px;font:600 17px/1.35 var(--sans);letter-spacing:-.02em;overflow-wrap:anywhere}
+.oss-repo{font:12px/1.4 var(--mono);color:var(--muted);margin-bottom:17px;overflow-wrap:anywhere}
+.oss-card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:7px;border-top:1px solid var(--line);padding-top:10px;color:var(--muted);font:11px/1.3 var(--mono)}
+.oss-arrow{font-size:19px;line-height:1;color:var(--accent);transition:transform .18s}
+.oss-card:hover .oss-arrow{transform:translate(2px,-2px)}
+.oss-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px;color:var(--muted);font:11px/1.6 var(--mono)}
+.oss-empty{padding:28px;border:1px dashed var(--line);color:var(--muted);text-align:center}
+@media(max-width:1110px){.oss-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:850px){.oss-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.nav-links{gap:8px 12px;justify-content:flex-start;flex-wrap:wrap}.nav-links a{padding-block:5px;white-space:nowrap}.oss-toolbar{gap:15px}.oss-filter{padding:8px 10px}.oss-card-link{padding:15px;min-height:215px}.oss-card h3{font-size:16px}.oss-card-top{gap:7px}}
+@media(max-width:480px){.oss-grid{grid-template-columns:1fr}.oss-card-link{min-height:195px}.oss-card-top{gap:10px}.oss-filter{flex:1 1 auto}.oss-filters{width:100%}}
+@media print{.oss-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.oss-card{break-inside:avoid;box-shadow:none}.oss-filter{border:0}.oss-github{display:none}}
+
 </style>
 </head>
 <body>
@@ -305,7 +346,7 @@ footer{border-top:1px solid var(--line);padding-block:25px}
 <header class="site-header">
 <nav class="wrap nav" aria-label="Main navigation">
 <a href="#home" class="brand" aria-label="Vinayak Singh home"><span class="mark" aria-hidden="true">v.</span><span>vinayak.</span></a>
-<ul class="nav-links"><li><a href="#projects">Work</a></li><li><a href="#about">About</a></li><li><a href="#skills">Toolkit</a></li><li><a href="#experience">Campus</a></li><li><a href="#contact">Contact</a></li></ul>
+<ul class="nav-links"><li><a href="#projects">Work</a></li><li><a href="#about">About</a></li><li><a href="#skills">Toolkit</a></li><li><a href="#open-source">Open Source</a></li><li><a href="#experience">Campus</a></li><li><a href="#contact">Contact</a></li></ul>
 <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme"><span aria-hidden="true">☾</span></button>
 </nav>
 <div class="read-progress" aria-hidden="true"><i id="read-progress"></i></div>
@@ -364,7 +405,7 @@ footer{border-top:1px solid var(--line);padding-block:25px}
   <div class="console-bar"><span id="console-heading">TERMINAL <span class="console-dim">/ portfolio explorer</span></span><button type="button" class="console-clear" id="console-clear" aria-label="Clear terminal">clear</button></div>
   <div class="console-output" id="console-output" role="log" aria-live="polite" aria-label="Terminal output"><p class="console-system">vin@orbit:~$ help</p><p>Select a technology above or type a command below. Explore real projects and the tools behind them.</p></div>
   <form id="orbit-command" class="console-form" autocomplete="off"><label for="orbit-input" class="console-prompt">vin@orbit:~$</label><input id="orbit-input" name="command" maxlength="90" spellcheck="false" autocapitalize="off" aria-label="Enter portfolio command" placeholder="try: projects" required><button type="submit" class="console-run" aria-label="Run command">↵</button></form>
-  <div class="console-shortcuts" role="group" aria-label="Quick commands"><button type="button" data-command="projects">projects</button><button type="button" data-command="skills">skills</button><button type="button" data-command="about">about</button><button type="button" data-command="contact">contact</button><button type="button" data-command="help">help</button></div>
+  <div class="console-shortcuts" role="group" aria-label="Quick commands"><button type="button" data-command="projects">projects</button><button type="button" data-command="skills">skills</button><button type="button" data-command="about">about</button><button type="button" data-command="open-source">open-source</button><button type="button" data-command="contact">contact</button><button type="button" data-command="help">help</button></div>
   <noscript><p class="console-system">JavaScript is needed for the workspace. All project and contact links are available below.</p></noscript>
  </section>
 </aside>
@@ -419,11 +460,111 @@ footer{border-top:1px solid var(--line);padding-block:25px}
 <div class="about-grid"><div class="prose"><p>I'm a second-year computer science student at the Indian Institute of Information Technology, Una. I enjoy understanding the logic behind a system as much as I enjoy making it look and feel right.</p><p>On campus, I spend time with technical and creative clubs, working on event graphics, collaborating with other students and trying practical engineering projects. Outside the classroom, I'm building up my problem-solving skills and exploring full-stack development.</p><p>I like projects that teach me something new. I'm still figuring out where I want to specialize, and that's part of the fun.</p></div><aside class="note"><span class="mono">A few details</span><h3>My academic path</h3><dl><dt>Degree</dt><dd>B.Tech, Computer Science &amp; Engineering</dd><dt>Institute</dt><dd>IIIT Una · 2025–2029</dd><dt>Admission</dt><dd>JEE Main 2025</dd><dt>School academics</dt><dd>Class XII: 93% · Class X: 94%</dd></dl></aside></div></section>
 <section class="section" id="skills" aria-labelledby="skills-title"><header class="section-head"><span class="kicker">03 / Toolkit</span><div><h2 id="skills-title">What I work with.</h2><p>Tools I reach for in coursework, prototypes and everyday practice.</p></div></header>
 <div class="tool-grid"><div class="tool"><h3>Problem solving</h3><p>Data structures, algorithms and programming fundamentals.</p><div class="tags"><span class="tag">C</span><span class="tag">C++</span><span class="tag">Python</span><a class="tag" href="https://leetcode.com/vinayak_62/">LeetCode ↗</a></div></div><div class="tool"><h3>Web development</h3><p>From interface design to responsive, working applications.</p><div class="tags"><span class="tag">HTML / CSS</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">Next.js</span></div></div><div class="tool"><h3>Backend &amp; data</h3><p>APIs, databases, and real-time communication.</p><div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Socket.IO</span><span class="tag">Git</span></div></div><div class="tool"><h3>Creative experiments</h3><p>Graphic design, hardware projects and local AI models.</p><div class="tags"><span class="tag">Graphic design</span><span class="tag">Arduino</span><span class="tag">Embedded systems</span><span class="tag">Ollama</span></div></div></div></section>
-<section class="section" id="experience" aria-labelledby="experience-title"><header class="section-head"><span class="kicker">04 / Campus life</span><div><h2 id="experience-title">Learning with people.</h2><p>Some of the ways I get involved outside regular coursework.</p></div></header>
+
+<section id="open-source" class="section" aria-labelledby="oss-title">
+  <header class="section-head"><span class="kicker">04 / Open source</span><div><h2 id="oss-title">Code beyond my own repos.</h2><p>Pull requests I've submitted to public projects, from bug fixes and performance improvements to documentation and dependency updates.</p></div></header>
+  <div class="oss-toolbar">
+    <div class="oss-filters" role="group" aria-label="Filter pull requests">
+      <button type="button" class="oss-filter" data-pr-filter="all" aria-pressed="true" disabled><strong data-pr-count="all">12</strong><span>Total</span></button>
+      <button type="button" class="oss-filter" data-pr-filter="merged" aria-pressed="false" disabled><strong data-pr-count="merged">2</strong><span>Merged</span></button>
+      <button type="button" class="oss-filter" data-pr-filter="open" aria-pressed="false" disabled><strong data-pr-count="open">9</strong><span>Open</span></button>
+      <button type="button" class="oss-filter" data-pr-filter="closed" aria-pressed="false" disabled><strong data-pr-count="closed">1</strong><span>Closed</span></button>
+    </div>
+    <a class="textlink oss-github" href="https://github.com/pulls?q=is%3Apr+author%3Avinayaksingh108+is%3Apublic+-user%3Avinayaksingh108" target="_blank" rel="noopener noreferrer">View contributions on GitHub <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="oss-grid" id="oss-grid" aria-label="Pull requests"><article class="oss-card" data-pr-status="open">
+  <a class="oss-card-link" href="https://github.com/meshery/schemas/pull/1510" target="_blank" rel="noopener noreferrer" aria-label="Clarify the insertContentItem MCP contract — meshery/schemas #1510 (Open), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>ME</span><img src="https://github.com/meshery.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>Meshery</strong><span>#1510</span></span><span class="oss-badge">Open</span></div>
+    <h3 title="fix(content_item): clarify insertContentItem MCP contract details">Clarify the insertContentItem MCP contract</h3><p class="oss-repo">meshery/schemas</p>
+    <div class="oss-card-foot"><time datetime="2026-12-16">16 Dec 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="open">
+  <a class="oss-card-link" href="https://github.com/openwisp/openwisp-wifi-login-pages/pull/1284" target="_blank" rel="noopener noreferrer" aria-label="Upgrade eslint-plugin-jest to 29.17.2 — openwisp/openwisp-wifi-login-pages #1284 (Open), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>OP</span><img src="https://github.com/openwisp.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>OpenWISP</strong><span>#1284</span></span><span class="oss-badge">Open</span></div>
+    <h3 title="[deps] Upgraded eslint-plugin-jest to 29.17.2 #986">Upgrade eslint-plugin-jest to 29.17.2</h3><p class="oss-repo">openwisp/openwisp-wifi-login-pages</p>
+    <div class="oss-card-foot"><time datetime="2026-12-15">15 Dec 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="open">
+  <a class="oss-card-link" href="https://github.com/AOSSIE-Org/DebateAI/pull/852" target="_blank" rel="noopener noreferrer" aria-label="Eliminate redundant follow requests in the community feed — AOSSIE-Org/DebateAI #852 (Open), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>AO</span><img src="https://github.com/AOSSIE-Org.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>AOSSIE</strong><span>#852</span></span><span class="oss-badge">Open</span></div>
+    <h3 title="fix: eliminate redundant follow requests in community feed">Eliminate redundant follow requests in the community feed</h3><p class="oss-repo">AOSSIE-Org/DebateAI</p>
+    <div class="oss-card-foot"><time datetime="2026-12-15">15 Dec 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="open">
+  <a class="oss-card-link" href="https://github.com/RocketChat/Rocket.Chat/pull/42868" target="_blank" rel="noopener noreferrer" aria-label="Handle null input in password validation — RocketChat/Rocket.Chat #42868 (Open), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>RO</span><img src="https://github.com/RocketChat.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>Rocket.Chat</strong><span>#42868</span></span><span class="oss-badge">Open</span></div>
+    <h3 title="fix: PasswordPolicy.sendValidationMessage handles null input (#42149)">Handle null input in password validation</h3><p class="oss-repo">RocketChat/Rocket.Chat</p>
+    <div class="oss-card-foot"><time datetime="2026-10-17">17 Oct 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="open">
+  <a class="oss-card-link" href="https://github.com/RocketChat/Rocket.Chat/pull/42866" target="_blank" rel="noopener noreferrer" aria-label="Reject invalid characters in Base64 decoding — RocketChat/Rocket.Chat #42866 (Open), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>RO</span><img src="https://github.com/RocketChat.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>Rocket.Chat</strong><span>#42866</span></span><span class="oss-badge">Open</span></div>
+    <h3 title="fix: Base64.decode throws on invalid characters (#42157)">Reject invalid characters in Base64 decoding</h3><p class="oss-repo">RocketChat/Rocket.Chat</p>
+    <div class="oss-card-foot"><time datetime="2026-10-17">17 Oct 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="closed">
+  <a class="oss-card-link" href="https://github.com/lingdojo/kana-dojo/pull/32540" target="_blank" rel="noopener noreferrer" aria-label="Add a Japanese exam example — lingdojo/kana-dojo #32540 (Closed), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>LI</span><img src="https://github.com/lingdojo.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>LingDojo</strong><span>#32540</span></span><span class="oss-badge">Closed</span></div>
+    <h3 title="fix:#32539. added exam example">Add a Japanese exam example</h3><p class="oss-repo">lingdojo/kana-dojo</p>
+    <div class="oss-card-foot"><time datetime="2026-10-16">16 Oct 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="open">
+  <a class="oss-card-link" href="https://github.com/processing/p5.js/pull/9283" target="_blank" rel="noopener noreferrer" aria-label="Fix decimal rounding and padding in nfc() — processing/p5.js #9283 (Open), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>PR</span><img src="https://github.com/processing.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>Processing</strong><span>#9283</span></span><span class="oss-badge">Open</span></div>
+    <h3 title="fix:#9244. fix(nfc): round and pad decimals to requested precision">Fix decimal rounding and padding in nfc()</h3><p class="oss-repo">processing/p5.js</p>
+    <div class="oss-card-foot"><time datetime="2026-10-13">13 Oct 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="open">
+  <a class="oss-card-link" href="https://github.com/publiclab/plots2/pull/11881" target="_blank" rel="noopener noreferrer" aria-label="Fix the broken first-timers welcome link — publiclab/plots2 #11881 (Open), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>PU</span><img src="https://github.com/publiclab.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>Public Lab</strong><span>#11881</span></span><span class="oss-badge">Open</span></div>
+    <h3 title="fix: #11877Fix broken first-timers welcome link in CONTRIBUTING.md">Fix the broken first-timers welcome link</h3><p class="oss-repo">publiclab/plots2</p>
+    <div class="oss-card-foot"><time datetime="2026-10-13">13 Oct 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="merged">
+  <a class="oss-card-link" href="https://github.com/lingdojo/kana-dojo/pull/32232" target="_blank" rel="noopener noreferrer" aria-label="Add a Japanese video game quote — lingdojo/kana-dojo #32232 (Merged), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>LI</span><img src="https://github.com/lingdojo.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>LingDojo</strong><span>#32232</span></span><span class="oss-badge">Merged</span></div>
+    <h3 title="Issue -#32231 Add new video game quote – Raoh from Fist of the North Star: Lost Paradise">Add a Japanese video game quote</h3><p class="oss-repo">lingdojo/kana-dojo</p>
+    <div class="oss-card-foot"><time datetime="2026-10-12">12 Oct 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="open">
+  <a class="oss-card-link" href="https://github.com/processing/p5.js/pull/9273" target="_blank" rel="noopener noreferrer" aria-label="Fix pointer-release state for multi-touch events — processing/p5.js #9273 (Open), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>PR</span><img src="https://github.com/processing.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>Processing</strong><span>#9273</span></span><span class="oss-badge">Open</span></div>
+    <h3 title="Resolves #9013">Fix pointer-release state for multi-touch events</h3><p class="oss-repo">processing/p5.js</p>
+    <div class="oss-card-foot"><time datetime="2026-10-11">11 Oct 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="open">
+  <a class="oss-card-link" href="https://github.com/lingdojo/kana-dojo/pull/32143" target="_blank" rel="noopener noreferrer" aria-label="Add a Japan fun fact to the dataset — lingdojo/kana-dojo #32143 (Open), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>LI</span><img src="https://github.com/lingdojo.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>LingDojo</strong><span>#32143</span></span><span class="oss-badge">Open</span></div>
+    <h3 title="added(appended) a new fun facts about Japan to the existing JSON file as requested in #32138.">Add a Japan fun fact to the dataset</h3><p class="oss-repo">lingdojo/kana-dojo</p>
+    <div class="oss-card-foot"><time datetime="2026-10-11">11 Oct 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article>
+<article class="oss-card" data-pr-status="merged">
+  <a class="oss-card-link" href="https://github.com/ysinghc/iiitu-acm/pull/10" target="_blank" rel="noopener noreferrer" aria-label="Rename verticals to departments — ysinghc/iiitu-acm #10 (Merged), opens in a new tab">
+    <div class="oss-card-top"><span class="oss-avatar" aria-hidden="true"><span>II</span><img src="https://github.com/ysinghc.png?size=96" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span class="oss-org"><strong>IIIT Una ACM</strong><span>#10</span></span><span class="oss-badge">Merged</span></div>
+    <h3 title="verticals to departments fix:issue #9">Rename verticals to departments</h3><p class="oss-repo">ysinghc/iiitu-acm</p>
+    <div class="oss-card-foot"><time datetime="2026-08-20">20 Aug 2026</time><span aria-hidden="true" class="oss-arrow">↗</span></div>
+  </a>
+</article></div>
+  <p id="oss-empty" class="oss-empty" hidden>No pull requests match this status.</p>
+  <div class="oss-bottom"><span id="oss-showing" role="status">Showing 12 pull requests</span><span id="oss-sync">GitHub snapshot · 18 Dec 2026</span></div>
+</section>
+
+<section class="section" id="experience" aria-labelledby="experience-title"><header class="section-head"><span class="kicker">05 / Campus life</span><div><h2 id="experience-title">Learning with people.</h2><p>Some of the ways I get involved outside regular coursework.</p></div></header>
 <article class="timeline"><span class="mono">2025 — Present</span><div><h3>Creative &amp; Organising Team</h3><span class="org">EIC · IIIT Una</span><p>Event branding, posters, brochures and visual communication for campus initiatives.</p></div></article>
 <article class="timeline"><span class="mono">2025 — Present</span><div><h3>Technical Member</h3><span class="org">FORCE · IIIT Una</span><p>Technical workshops and collaborative projects exploring practical engineering and embedded systems.</p></div></article>
 <article class="timeline"><span class="mono">2025 — Present</span><div><h3>Member</h3><span class="org">EPMOC &amp; EUNOIA · IIIT Una</span><p>Helping with planning, coordination and campus cultural and literary initiatives.</p></div></article></section>
-<section id="contact" class="section" aria-labelledby="contact-title"><header class="section-head"><span class="kicker">05 / Get in touch</span><div><h2 id="contact-title">Let's make something.</h2></div></header>
+<section id="contact" class="section" aria-labelledby="contact-title"><header class="section-head"><span class="kicker">06 / Get in touch</span><div><h2 id="contact-title">Let's make something.</h2></div></header>
 <div class="contact-grid"><div class="contact-intro"><p>Have a project idea, feedback on something I've built, or just want to talk about technology? I'd like to hear from you.</p><div class="email-actions"><a class="email" id="contact-email" href="mailto:vinayak.work25@gmail.com">vinayak.work25@gmail.com ↗</a><button type="button" id="copy-email" class="copy-btn" hidden>Copy email</button></div><p class="copy-status" id="copy-status" role="status"></p><div class="socials"><a href="https://www.linkedin.com/in/vinayak-singh-22a93436a/">LinkedIn ↗</a><a href="https://github.com/vinayaksingh108">GitHub ↗</a><a href="https://leetcode.com/vinayak_62/">LeetCode ↗</a></div></div>
 <form id="contactForm" action="https://formspree.io/f/mbdnjgyp" method="POST">
 <div hidden><label for="company">Leave empty</label><input id="company" name="_gotcha" tabindex="-1" autocomplete="off"></div>
@@ -623,7 +764,7 @@ footer{border-top:1px solid var(--line);padding-block:25px}
     output.replaceChildren();
     line("vin@orbit:~$ " + raw.trim(),"console-system");
     if (command === "help") {
-      line("projects  skills  about  contact  clear");
+      line("projects  skills  about  open-source  contact  clear");
       line("inspect <technology>  |  open <project>");
       line("Example: inspect react · open touchsync");
     } else if (command === "projects") {
@@ -635,6 +776,8 @@ footer{border-top:1px solid var(--line);padding-block:25px}
     } else if (command === "about") {
       line("Vinayak Singh | B.Tech CSE, IIIT Una (2025–2029). Software, design and problem solving.");
       sectionLink("More about me","#about");
+    } else if (command === "open-source" || command === "open source") {
+      sectionLink("Open source contributions","#open-source");
     } else if (command === "contact") {
       line("Email: vinayak.work25@gmail.com");
       sectionLink("Contact form","#contact");
@@ -721,6 +864,136 @@ footer{border-top:1px solid var(--line);padding-block:25px}
       send.textContent = "Send message ↗";
     }
   });
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  const grid = document.getElementById("oss-grid");
+  const filters = Array.from(document.querySelectorAll("[data-pr-filter]"));
+  const showing = document.getElementById("oss-showing");
+  const empty = document.getElementById("oss-empty");
+  const sync = document.getElementById("oss-sync");
+  const user = "vinayaksingh108";
+  const orgNames = {"meshery":"Meshery","openwisp":"OpenWISP","AOSSIE-Org":"AOSSIE","RocketChat":"Rocket.Chat","lingdojo":"LingDojo","processing":"Processing","publiclab":"Public Lab","ysinghc":"IIIT Una ACM"};
+  const readableTitles = {"meshery/schemas#1510":"Clarify the insertContentItem MCP contract","openwisp/openwisp-wifi-login-pages#1284":"Upgrade eslint-plugin-jest to 29.17.2","AOSSIE-Org/DebateAI#852":"Eliminate redundant follow requests in the community feed","RocketChat/Rocket.Chat#42868":"Handle null input in password validation","RocketChat/Rocket.Chat#42866":"Reject invalid characters in Base64 decoding","lingdojo/kana-dojo#32540":"Add a Japanese exam example","processing/p5.js#9283":"Fix decimal rounding and padding in nfc()","publiclab/plots2#11881":"Fix the broken first-timers welcome link","lingdojo/kana-dojo#32232":"Add a Japanese video game quote","processing/p5.js#9273":"Fix pointer-release state for multi-touch events","lingdojo/kana-dojo#32143":"Add a Japan fun fact to the dataset","ysinghc/iiitu-acm#10":"Rename verticals to departments"};
+  let filter = "all";
+
+  function applyFilter(next) {
+    filter = next;
+    let visible = 0;
+    const cards = Array.from(grid.querySelectorAll(".oss-card"));
+    const counts = {all:cards.length, merged:0, open:0, closed:0};
+    cards.forEach(card => {
+      const state = card.dataset.prStatus;
+      counts[state]++;
+      card.hidden = filter !== "all" && state !== filter;
+      if (!card.hidden) visible++;
+    });
+    filters.forEach(button => {
+      button.setAttribute("aria-pressed", String(button.dataset.prFilter === filter));
+      button.querySelector("strong").textContent = counts[button.dataset.prFilter];
+    });
+    empty.hidden = visible !== 0;
+    showing.textContent = filter === "all" ? "Showing " + visible + " pull requests" : "Showing " + visible + " of " + cards.length + " pull requests";
+  }
+  filters.forEach(button => {
+    button.disabled = false;
+    button.addEventListener("click", () => applyFilter(button.dataset.prFilter));
+  });
+  function avatarFallback(img) {
+    if (img.complete && !img.naturalWidth) img.hidden = true;
+    img.addEventListener("error", () => { img.hidden = true; }, {once:true});
+  }
+  grid.querySelectorAll(".oss-avatar img").forEach(avatarFallback);
+  applyFilter("all");
+
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+  function lookup(object, key, fallback) {
+    return Object.prototype.hasOwnProperty.call(object,key) ? object[key] : fallback;
+  }
+  function displayDate(value) {
+    return new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(value));
+  }
+  function makeCard(item) {
+    const url = new URL(item.html_url);
+    const match = url.pathname.match(/^\/([a-zA-Z0-9-]+)\/([a-zA-Z0-9_.-]+)\/pull\/(\d+)\/?$/);
+    if (url.origin !== "https://github.com" || !match || match[1].toLowerCase() === user || !item.pull_request || item.user?.login?.toLowerCase() !== user) return null;
+    const [,owner,repo,number] = match;
+    const date = new Date(item.created_at);
+    if (!Number.isFinite(date.getTime())) return null;
+    const state = item.pull_request.merged_at ? "merged" : item.state === "closed" ? "closed" : "open";
+    const status = state[0].toUpperCase() + state.slice(1);
+    const fullRepo = owner + "/" + repo;
+    const rawTitle = String(item.title || "").trim().replace(/\s+/g," ");
+    const title = lookup(readableTitles,fullRepo+"#"+number,rawTitle || "Pull request #"+number);
+    const name = lookup(orgNames,owner,owner);
+    const card = el("article","oss-card"); card.dataset.prStatus = state;
+    const link = el("a","oss-card-link"); link.href = url.href; link.target = "_blank"; link.rel = "noopener noreferrer";
+    link.setAttribute("aria-label",title+" — "+fullRepo+" #"+number+" ("+status+"), opens in a new tab");
+    const top = el("div","oss-card-top");
+    const avatar = el("span","oss-avatar"); avatar.setAttribute("aria-hidden","true");
+    const img = el("img"); img.alt = ""; img.width = 42; img.height = 42; img.loading = "lazy"; img.decoding = "async";
+    avatar.append(el("span","",name.slice(0,2).toUpperCase()),img);
+    img.src = "https://github.com/"+encodeURIComponent(owner)+".png?size=96"; avatarFallback(img);
+    const org = el("span","oss-org"); org.append(el("strong","",name),el("span","","#"+number));
+    top.append(avatar,org,el("span","oss-badge",status));
+    const heading = el("h3","",title); heading.title = rawTitle;
+    const foot = el("div","oss-card-foot");
+    const time = el("time","",displayDate(item.created_at)); time.dateTime = date.toISOString().slice(0,10);
+    const arrow = el("span","oss-arrow","↗"); arrow.setAttribute("aria-hidden","true"); foot.append(time,arrow);
+    link.append(top,heading,el("p","oss-repo",fullRepo),foot); card.append(link);
+    return card;
+  }
+  // Public GitHub data only; the rendered snapshot remains usable if retrieval fails.
+  async function refresh() {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    try {
+      const query = "is:pr is:public author:"+user+" -user:"+user;
+      const base = "https://api.github.com/search/issues?q="+encodeURIComponent(query)+"&sort=created&order=desc&per_page=100";
+      const first = await fetch(base,{headers:{Accept:"application/vnd.github+json"},signal:controller.signal});
+      if (!first.ok) throw new Error("GitHub unavailable");
+      const data = await first.json();
+      if (data.incomplete_results || !Array.isArray(data.items)) throw new Error("Incomplete response");
+      const items = data.items.slice();
+      const pages = Math.min(10,Math.ceil(data.total_count/100));
+      for (let page = 2; page <= pages; page++) {
+        const response = await fetch(base+"&page="+page,{headers:{Accept:"application/vnd.github+json"},signal:controller.signal});
+        if (!response.ok) throw new Error("Incomplete response");
+        const next = await response.json();
+        if (next.incomplete_results || !Array.isArray(next.items)) throw new Error("Incomplete response");
+        items.push(...next.items);
+      }
+      const seen = new Set();
+      const cards = items.filter(item => {
+        if (seen.has(item.html_url)) return false;
+        seen.add(item.html_url); return true;
+      }).map(makeCard).filter(Boolean);
+      if (cards.length < Math.min(data.total_count,1000)) throw new Error("Incomplete results");
+      // Avoid replacing a currently focused link with a fresh DOM node.
+      if (grid.contains(document.activeElement)) return;
+      grid.replaceChildren(...cards);
+      applyFilter(filter);
+      sync.textContent = "Updated from GitHub · "+displayDate(new Date().toISOString());
+      if (data.total_count > 1000) sync.textContent += " · latest 1,000";
+    } catch (_) {
+      // Keep the verified snapshot visible, including counts and clickable PRs.
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  if (typeof IntersectionObserver === "function") {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) { observer.disconnect(); refresh(); }
+    }, {rootMargin:"300px"});
+    observer.observe(document.getElementById("open-source"));
+  } else refresh();
 })();
 </script>
 </body>
